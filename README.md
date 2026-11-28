@@ -1,6 +1,6 @@
 # M559A · Routing
 
-Ward-Beck Systems M559A. Wiki page: [M559A on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/PAGES/M559A.html)
+Ward-Beck Systems M559A. Wiki page: [M559A on WBSps.ca](https://wardbecksystems.github.io/WBSps.ca/WBSps.ca/Github.WardBeckSystems/MODULES.ROUTING.M559A/)
 
 | Folder | What is in it | Files |
 |---|---|---|
